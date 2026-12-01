@@ -1,0 +1,6 @@
+# torch dan torchvision diinstal terpisah (lihat README)
+segmentation-models-pytorch
+opencv-python
+pillow
+numpy
+gradio
