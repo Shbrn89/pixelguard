@@ -10,15 +10,13 @@ import streamlit as st
 import torch
 from PIL import Image
 
-# common.py dan model.py ada di folder utama repo
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from common import ela, open_upload  # noqa: E402
 from model import build_model, predict  # noqa: E402
 
-# GANTI USERNAME dengan username GitHub kamu
-MODEL_URL = "https://github.com/USERNAME/pixelguard/releases/download/v1.0/best_model.pth"
+MODEL_URL = "https://github.com/Shbrn89/pixelguard/releases/download/v1.0/best_model.pth"
 MAX_MB = 10
-MAX_PIXELS = 4_000_000  # dibatasi karena server memakai CPU
+MAX_PIXELS = 4_000_000  
 
 st.set_page_config(page_title="PixelGuard", layout="wide")
 
