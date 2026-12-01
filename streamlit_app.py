@@ -3,7 +3,7 @@ import gdown
 import streamlit as st
 import torch
 
-FILE_ID = "TEMPEL_FILE_ID_GOOGLE_DRIVE_DI_SINI"
+FILE_ID = "1qmxqeIaSgGJLcSJeCtprgBZcNl2oWSxy"
 MODEL_PATH = "models/best_model.pth"
 
 @st.cache_resource
