@@ -34,7 +34,7 @@ These are **validation** results. The same split was used to select the model an
 thresholds, so they are not an independent test and may be optimistic.
 
 ## Setup (Windows, NVIDIA GPU)
-Developed with Python 3.13 on an RTX 5060.
+Developed with Python 3.13 
 
     python -m venv .venv
     .venv\Scripts\Activate.ps1
